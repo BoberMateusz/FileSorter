@@ -6,7 +6,7 @@ from rich.table import Table
 
 console = Console()
 DOWNLOADS = Path.home() / "Downloads"
-SUPPORTED = {".txt", ".md", ".py", ".csv", ".log", ".pdf", ".png", ".jpg", ".jpeg", ".webp"}
+SUPPORTED = {".txt", ".md", ".py", ".csv", ".log", ".pdf", ".png", ".jpg", ".jpeg", ".webp", ".docx"}
 
 
 def ask_folder() -> Path:
